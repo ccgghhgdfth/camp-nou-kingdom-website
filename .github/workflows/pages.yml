@@ -20,11 +20,20 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Create .nojekyll
+        run: touch .nojekyll
       - name: Upload static files as artifact
         uses: actions/upload-artifact@v4
         with:
           name: github-pages
-          path: .
+          path: |
+            index.html
+            assets/
+            config/
+            docs/
+            screenshots/
+            README.md
+            .nojekyll
           if-no-files-found: error
 
   deploy:
