@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <title>Abstract football pitch lines</title>
+  <g fill="none" stroke="#c9a24a" stroke-opacity="0.12" stroke-width="1.5">
+    <rect x="40" y="40" width="1120" height="720" rx="8"/>
+    <line x1="600" y1="40" x2="600" y2="760"/>
+    <circle cx="600" cy="400" r="130"/>
+    <circle cx="600" cy="400" r="6" fill="#c9a24a" fill-opacity="0.25"/>
+    <rect x="40" y="190" width="170" height="420"/>
+    <rect x="990" y="190" width="170" height="420"/>
+    <rect x="40" y="300" width="70" height="200"/>
+    <rect x="1090" y="300" width="70" height="200"/>
+    <path d="M210 300a120 120 0 0 1 0 200M990 300a120 120 0 0 0 0 200"/>
+  </g>
+</svg>

@@ -1,0 +1,185 @@
+<!doctype html>
+<!-- type: software · site-kind: gaming · brand palette: black gold, original crown with 7 and 10 numerals · hero: photo (type-led over original pitch artwork) · nav: nav-centre · footer: footer-statement · close: close-word · rhythm: dark-band · buttons: solid · mark: initial · moment: letters-assemble (tiered, reduced-motion safe) -->
+<html lang="zh-CN" data-type="software" data-site-kind="gaming" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Camp Nou Kingdom：独立游戏工作室官方网站</title>
+  <meta name="description" content="诺坎普国国王的工作室官网，展示已在 TapTap 公开发布的游戏作品、版本公告与联系方式。">
+  <meta name="site-kind" content="gaming">
+  <meta name="page-type" content="software">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Camp Nou Kingdom：独立游戏工作室官方网站">
+  <meta property="og:description" content="创造世界，续写传奇。展示已在 TapTap 公开发布的游戏作品。">
+  <meta property="og:image" content="assets/img/og-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#17130d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..600&family=Onest:wght@400..600&family=Martian+Mono:wght@400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('m-enter');setTimeout(function(){document.documentElement.classList.add('m-enter-done')},700)</script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <header class="nav" id="siteHeader">
+    <div class="wrap nav__bar">
+      <a class="skip-link" href="#main">跳到主要内容</a>
+      <a class="nav__logo" href="#top" aria-label="Camp Nou Kingdom 首页">
+        <span class="nav__mark" aria-hidden="true"><img src="assets/img/crown-mark.svg" alt=""></span>
+        <span>Camp Nou Kingdom</span>
+      </a>
+      <nav class="nav__links" id="primaryNav" aria-label="主导航">
+        <a href="#works">游戏作品</a>
+        <a href="#news">版本公告</a>
+        <a href="#about">工作室</a>
+        <a href="#contact">联系方式</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="btn btn--primary" href="#works">查看作品</a>
+      </div>
+      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="打开导航菜单">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" data-enter aria-labelledby="heroTitle">
+      <div class="hero__art" aria-hidden="true">
+        <img src="assets/img/pitch-lines.svg" alt="">
+        <span class="hero__num hero__num--7">7</span>
+        <span class="hero__num hero__num--10">10</span>
+      </div>
+      <div class="wrap hero__inner">
+        <div class="hero__copy">
+          <p class="hero__eyebrow">独立游戏工作室 · V0.0.1</p>
+          <h1 id="heroTitle">创造世界，<br>续写传奇。</h1>
+          <p class="hero__lead">诺坎普国国王的工作室。这里只展示已在 TapTap 公开发布的作品；我们把玩法和节奏打磨好，再交给玩家。</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#works">查看已发布作品</a>
+            <a class="btn btn--secondary" href="#about">了解工作室</a>
+          </div>
+          <dl class="hero__facts">
+            <div><dt>作品范围</dt><dd>TapTap 已公开</dd></div>
+            <div><dt>当前版本</dt><dd>V0.0.1</dd></div>
+            <div><dt>团队性质</dt><dd>独立游戏工作室</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="works" aria-labelledby="worksTitle">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">作品</p>
+          <h2 id="worksTitle">游戏作品</h2>
+          <p class="section-lead">这里只出现工作室在 TapTap 已公开发布的游戏。每款作品的名称、平台、时间与链接都在配置文件里维护。</p>
+        </div>
+        <div id="gameList" class="game-grid" aria-live="polite" aria-busy="true"></div>
+        <div id="gameEmpty" class="empty" hidden>
+          <div class="empty__mark" aria-hidden="true"><span>7</span><span>10</span></div>
+          <h3>暂无已公开作品</h3>
+          <p>工作室还没有在 TapTap 公开发布的游戏。已上线作品确认后，会通过配置文件加入这里。</p>
+          <a class="text-link" href="#contact">联系工作室</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="news" aria-labelledby="newsTitle">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">公告</p>
+          <h2 id="newsTitle">版本更新公告</h2>
+          <p class="section-lead">官网自身的版本记录，以及已公开作品的更新日志。公告日期与内容均来自配置文件。</p>
+        </div>
+        <div id="newsList" class="news-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section section--statement" id="about" aria-labelledby="aboutTitle">
+      <div class="wrap about-layout">
+        <div>
+          <div class="section-head">
+            <p class="kicker">工作室</p>
+            <h2 id="aboutTitle">诺坎普国国王的工作室</h2>
+          </div>
+          <div id="aboutText" class="about-copy"></div>
+        </div>
+        <aside class="principles" aria-label="工作室原则">
+          <div id="principlesList"></div>
+          <div class="principles__numbers" aria-hidden="true"><span>7</span><span>10</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contactTitle">
+      <div class="wrap contact-layout">
+        <div class="section-head">
+          <p class="kicker">联系</p>
+          <h2 id="contactTitle">联系方式</h2>
+          <p class="section-lead">商务合作、玩家反馈与媒体咨询，请通过以下方式联系。</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-row">
+            <span class="contact-label">邮箱</span>
+            <span id="contactEmail" class="contact-value">尚未公开</span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">TapTap 厂商页</span>
+            <span id="contactTapTap" class="contact-value">尚未公开</span>
+          </div>
+          <p class="contact-note">联系方式确认后，会在配置文件中更新；当前页面不展示未经确认的邮箱或链接。</p>
+          <form id="contactForm" class="contact-form" novalidate>
+            <label for="message">留言内容</label>
+            <textarea id="message" name="message" rows="4" required placeholder="写下你的合作想法或问题"></textarea>
+            <p class="field-error" id="messageError" hidden>请填写留言内容。</p>
+            <button class="btn btn--primary" type="submit">发送留言</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="game-dialog" id="gameDialog" aria-labelledby="dlgTitle">
+    <div class="game-dialog__inner">
+      <button class="dialog-close" type="button" data-close-dialog aria-label="关闭详情">×</button>
+      <p class="kicker" id="dlgStatus"></p>
+      <h2 id="dlgTitle"></h2>
+      <p id="dlgSummary"></p>
+      <h3>作品介绍</h3>
+      <p id="dlgDescription"></p>
+      <h3>游戏特色</h3>
+      <ul id="dlgFeatures"></ul>
+      <h3>版本信息</h3>
+      <dl class="dlg-meta" id="dlgMeta"></dl>
+      <a class="btn btn--primary" id="dlgLink" target="_blank" rel="noopener noreferrer" hidden>在 TapTap 查看</a>
+    </div>
+  </dialog>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__close">
+        <h2>创造世界，续写传奇。</h2>
+        <a class="btn btn--primary" href="#works">查看已发布作品</a>
+      </div>
+      <div class="footer__meta">
+        <div class="footer__brand">
+          <img src="assets/img/crown-mark.svg" alt="" width="28" height="28">
+          <span>Camp Nou Kingdom</span>
+        </div>
+        <p>© <span id="year"></span> 诺坎普国国王的工作室 · V0.0.1</p>
+        <nav aria-label="页脚导航">
+          <a href="#works">游戏作品</a>
+          <a href="#news">版本公告</a>
+          <a href="#about">工作室</a>
+          <a href="#contact">联系方式</a>
+        </nav>
+        <p class="footer__note">本站不使用第三方广告、注册、支付或统计服务。</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
